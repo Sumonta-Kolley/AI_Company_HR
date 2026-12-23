@@ -1,47 +1,55 @@
 <a id="top"></a>
 
-<div align="center">
+<h1 align="center">✦ WorkMind: AI-Powered HR Workspace</h1>
 
-# 🌿 WorkMind
+<h3 align="center">
+Manage employee records, find answers with AI, approve monthly salaries,<br />
+and send salary notifications — all from one connected website.
+</h3>
 
-### Your people. Your data. One intelligent workspace.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13%2B-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python 3.13+" />
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=flat&amp;logo=react&amp;logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI backend" />
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat&amp;logo=mysql&amp;logoColor=white" alt="MySQL database" />
+  <img src="https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini AI" />
+  <img src="https://img.shields.io/badge/Gmail-SMTP-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Gmail SMTP" />
+  <img src="https://img.shields.io/badge/Vercel-Deployment-000000?style=flat&amp;logo=vercel&amp;logoColor=white" alt="Vercel deployment" />
+</p>
 
-An employee portal that brings **MySQL records**, **Gemini-powered search**,
-**monthly salary approvals**, and **Gmail notifications** into one web interface.
-
-**React · FastAPI · MySQL · Google Gemini · Vercel**
-
-[Open the website](https://ai-company-hr.vercel.app) · [User guide](PORTAL_GUIDE.md) · [Deployment guide](DEPLOY_VERCEL.md)
-
-</div>
+<p align="center">
+  <a href="https://ai-company-hr.vercel.app">🌐 Open Website</a> ·
+  <a href="PORTAL_GUIDE.md">📖 User Guide</a> ·
+  <a href="DEPLOY_VERCEL.md">🚀 Deployment Guide</a>
+</p>
 
 ---
 
-![WorkMind dashboard with employee totals, department summaries, and an AI assistant shortcut](docs/screenshots/overview.png)
+## 📑 Table of Contents
 
-> Screenshots use fictional employee records from the browser test suite. The deployed workspace requires an HR account; test credentials are not production credentials.
+- [🌿 Meet WorkMind](#meet-workmind)
+- [✨ Features](#features)
+- [🖼️ Product Tour](#product-tour)
+- [🧭 How It Works](#architecture)
+- [🧰 Tech Stack](#technology-stack)
+- [🚀 Getting Started (Step by Step)](#getting-started)
+- [⚙️ Configuration](#configuration)
+- [🤖 AI Assistant](#ai-assistant)
+- [💸 Salary & Email Workflow](#salary-and-email-workflow)
+- [🗄️ Database Design](#database-design)
+- [🔒 Security & Data Handling](#security-and-data-handling)
+- [☁️ Deploy on Vercel](#deploy-on-vercel)
+- [📁 Project Structure](#project-structure)
+- [🔌 API Reference](#api-overview)
+- [🧪 Development & Testing](#development-and-testing)
+- [🧯 Troubleshooting](#troubleshooting)
+- [📌 Current Scope & Limitations](#current-scope)
 
-## Contents
+---
 
-- [Meet WorkMind](#meet-workmind)
-- [Features](#features)
-- [Product tour](#product-tour)
-- [Architecture](#architecture)
-- [Technology stack](#technology-stack)
-- [Getting started](#getting-started)
-- [Configuration](#configuration)
-- [AI assistant](#ai-assistant)
-- [Salary and email workflow](#salary-and-email-workflow)
-- [Database design](#database-design)
-- [Security and data handling](#security-and-data-handling)
-- [Deploy on Vercel](#deploy-on-vercel)
-- [Project structure](#project-structure)
-- [API overview](#api-overview)
-- [Development and testing](#development-and-testing)
-- [Troubleshooting](#troubleshooting)
-- [Current scope](#current-scope)
+<a id="meet-workmind"></a>
 
-## Meet WorkMind
+## 🌿 Meet WorkMind
 
 WorkMind gives HR administrators a single place to maintain employee information, ask questions about their workforce, review salaries, and notify employees. Records and approvals are saved in MySQL, so they persist across browser sessions and deployments.
 
@@ -51,7 +59,11 @@ The project combines a React interface with a Python backend. Gemini translates 
 
 The `frontend/` folder contains the browser interface for this application. The Python modules provide its backend. Development and deployment use the same implementation, and routine HR tasks are available through the website.
 
-## Features
+---
+
+<a id="features"></a>
+
+## ✨ Features
 
 | Area | What you can do |
 | --- | --- |
@@ -65,7 +77,15 @@ The `frontend/` folder contains the browser interface for this application. The 
 
 Salary amounts are displayed in **INR**. An approved salary is an HR record; the application does not transfer funds.
 
-## Product tour
+---
+
+<a id="product-tour"></a>
+
+## 🖼️ Product Tour
+
+![WorkMind dashboard with employee totals, department summaries, and an AI assistant shortcut](docs/screenshots/overview.png)
+
+> Screenshots use fictional employee records from the browser test suite. The deployed workspace requires an HR account; test credentials are not production credentials.
 
 <details>
 <summary><strong>👥 Employee directory — profiles, filters, and CSV export</strong></summary>
@@ -110,7 +130,11 @@ Email sending is simulated in this screenshot. Opening a preview or approving a 
 
 </details>
 
-## Architecture
+---
+
+<a id="architecture"></a>
+
+## 🧭 How It Works
 
 ```mermaid
 flowchart LR
@@ -131,7 +155,11 @@ flowchart LR
 
 On Vercel, the frontend and API are deployed together from the project root. MySQL is hosted separately.
 
-## Technology stack
+---
+
+<a id="technology-stack"></a>
+
+## 🧰 Tech Stack
 
 | Layer | Implementation |
 | --- | --- |
@@ -148,7 +176,11 @@ On Vercel, the frontend and API are deployed together from the project root. MyS
 
 Exact dependency declarations are in [pyproject.toml](pyproject.toml), [requirements.txt](requirements.txt), and [frontend/package.json](frontend/package.json). The frontend lockfile records resolved package versions.
 
-## Getting started
+---
+
+<a id="getting-started"></a>
+
+## 🚀 Getting Started (Step by Step)
 
 Already using the deployed workspace? Open the website and sign in. The following steps are for setting up a fresh development environment or another installation of the same application.
 
@@ -226,7 +258,11 @@ Keep the development server running while using this address. A deployed Vercel 
 
 > Your portal password, MySQL password, and Google app password serve different purposes. Creating the HR account does not send email.
 
-## Configuration
+---
+
+<a id="configuration"></a>
+
+## ⚙️ Configuration
 
 Credentials belong in `.env` during development and in **Vercel → Project → Settings → Environment Variables** when deployed. Values already supplied in the process environment take precedence over the default `.env` loader.
 
@@ -251,7 +287,11 @@ Vercel requires verified database TLS. Use the certificate option appropriate to
 
 The model default in this repository is `gemini-helium`. Model access depends on your Google project; set `GEMINI_MODEL` to an available model compatible with the Interactions API and the structured response used in [portal_ai.py](portal_ai.py).
 
-## AI assistant
+---
+
+<a id="ai-assistant"></a>
+
+## 🤖 AI Assistant
 
 Try questions such as:
 
@@ -278,7 +318,11 @@ Employee result rows are not included in the Gemini request. Names or other info
 
 The assistant supports AND-combined filters and count/sum/average/minimum/maximum queries. It does not execute model-generated SQL, edit employees, approve salaries, or send messages. Unsupported or ambiguous requests can require clarification.
 
-## Salary and email workflow
+---
+
+<a id="salary-and-email-workflow"></a>
+
+## 💸 Salary & Email Workflow
 
 ### Review and approve
 
@@ -323,7 +367,11 @@ After an interrupted send, refresh after two minutes. For an uncertain result, c
 
 The application guards against concurrent and repeated sends and limits sending requests to 10 per minute per HR account. Gmail account limits still apply. Acceptance by Gmail is not proof of inbox delivery or that the employee read the message.
 
-## Database design
+---
+
+<a id="database-design"></a>
+
+## 🗄️ Database Design
 
 | Table | Stored information |
 | --- | --- |
@@ -338,7 +386,11 @@ Employee salary values use `Numeric(12, 2)`. A unique constraint on employee ID 
 
 Missing tables are created by the setup utility. Vercel does not run full schema creation on every cold start. The authenticated salary setup action can add the salary table to an existing installation.
 
-## Security and data handling
+---
+
+<a id="security-and-data-handling"></a>
+
+## 🔒 Security & Data Handling
 
 The implementation includes:
 
@@ -353,7 +405,11 @@ The implementation includes:
 
 Every portal account currently has HR administrator access to all employee and salary records. Keep `.env` files, database dumps, tokens, and real employee exports out of source control. The test suite uses synthetic data.
 
-## Deploy on Vercel
+---
+
+<a id="deploy-on-vercel"></a>
+
+## ☁️ Deploy on Vercel
 
 The project includes [vercel.json](vercel.json), [.python-version](.python-version), [.vercelignore](.vercelignore), and a FastAPI entrypoint in [pyproject.toml](pyproject.toml). The entrypoint is `portal_api:app`. Vercel builds the React assets from `frontend/`.
 
@@ -381,7 +437,11 @@ For an already-linked project, update the source and run `vercel --prod`, or pus
 
 See the [complete deployment guide](DEPLOY_VERCEL.md) and [Vercel's FastAPI documentation](https://vercel.com/docs/frameworks/backend/fastapi) for provisioning and deployment details.
 
-## Project structure
+---
+
+<a id="project-structure"></a>
+
+## 📁 Project Structure
 
 ```text
 .
@@ -424,7 +484,11 @@ See the [complete deployment guide](DEPLOY_VERCEL.md) and [Vercel's FastAPI docu
 
 `.venv/`, `frontend/node_modules/`, and `frontend/dist/` are environment dependencies and generated output. They are not separate product versions.
 
-## API overview
+---
+
+<a id="api-overview"></a>
+
+## 🔌 API Reference
 
 <details>
 <summary><strong>Expand the route reference</strong></summary>
@@ -455,7 +519,11 @@ The application's Swagger/OpenAPI routes are disabled.
 
 </details>
 
-## Development and testing
+---
+
+<a id="development-and-testing"></a>
+
+## 🧪 Development & Testing
 
 ### Run checks
 
@@ -491,7 +559,11 @@ After a successful frontend build and browser test run, copy the synthetic scree
 
 Keep business operations on the backend, validate request data, and use the shared API client for browser requests. Add focused tests when changing behavior. Explain the affected workflow and relevant checks in your change description.
 
-## Troubleshooting
+---
+
+<a id="troubleshooting"></a>
+
+## 🧯 Troubleshooting
 
 | Symptom | Check |
 | --- | --- |
@@ -512,7 +584,11 @@ Keep business operations on the backend, validate request data, and use the shar
 | Vercel reports invalid host or origin | Check system URL variables and the exact `PORTAL_PUBLIC_ORIGIN` for a custom domain. |
 | CSV export is too large | Narrow the filters; exports support up to 10,000 employees, with an additional deployed response-size cap. |
 
-## Current scope
+---
+
+<a id="current-scope"></a>
+
+## 📌 Current Scope & Limitations
 
 WorkMind currently provides an HR administrator workspace. Employee self-service roles, per-department access restrictions, full change auditing, bank integrations, tax calculations, automatic attendance collection, and payslip PDFs are not implemented.
 
