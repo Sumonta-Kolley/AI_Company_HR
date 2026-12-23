@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "buildCommand": "npm ci --prefix frontend && npm run build --prefix frontend",
+  "functions": {
+    "portal_api.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{.env,.env.*,.venv/**,venv/**,tests/**,test_*.py,frontend/node_modules/**,frontend/test-results/**,frontend/e2e/**,*.sql,*.dump,*.db}"
+    }
+  }
+}

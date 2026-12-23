@@ -1,0 +1,11 @@
+SQLAlchemy>=2.0,<3.0
+PyMySQL[rsa]>=1.1,<2.0
+python-dotenv>=1.0,<2.0
+fastapi==0.168.4
+uvicorn>=0.30,<1.0
+pwdlib[argon2]>=0.2,<1.0
+email-validator>=2.0,<3.0
+google-genai==3.12.0
+httpx>=0.28,<1.0
+
+ibtHQzsxc5yrbcdS
